@@ -3,3 +3,11 @@
 body {
     @apply bg-gray-400
 }
+
+.btn {
+    @apply bg-blue-400 text-white py-3 px-6 rounded-2xl border-0
+}
+
+.btn-danger {
+    @apply bg-red-500 text-white py-3 px-6 rounded-2xl border-0
+}

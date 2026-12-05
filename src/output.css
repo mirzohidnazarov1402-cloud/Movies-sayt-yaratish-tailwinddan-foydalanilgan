@@ -8,10 +8,13 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-red-500: oklch(63.7% 0.237 25.331);
     --color-blue-400: oklch(70.7% 0.165 254.624);
     --color-gray-400: oklch(70.7% 0.022 261.325);
+    --color-gray-800: oklch(27.8% 0.033 256.848);
     --color-white: #fff;
     --spacing: 0.25rem;
+    --container-xl: 36rem;
     --container-7xl: 80rem;
     --text-base: 1rem;
     --text-base--line-height: calc(1.5 / 1);
@@ -178,8 +181,11 @@
   .mx-auto {
     margin-inline: auto;
   }
-  .mb-6 {
-    margin-bottom: calc(var(--spacing) * 6);
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
   }
   .mb-7 {
     margin-bottom: calc(var(--spacing) * 7);
@@ -193,8 +199,14 @@
   .h-\[400px\] {
     height: 400px;
   }
+  .w-\[50\%\] {
+    width: 50%;
+  }
   .w-full {
     width: 100%;
+  }
+  .w-xl {
+    width: var(--container-xl);
   }
   .max-w-7xl {
     max-width: var(--container-7xl);
@@ -208,6 +220,9 @@
   .justify-between {
     justify-content: space-between;
   }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
   .gap-8 {
     gap: calc(var(--spacing) * 8);
   }
@@ -218,24 +233,30 @@
     border-top-left-radius: var(--radius-2xl);
     border-top-right-radius: var(--radius-2xl);
   }
-  .border-0 {
+  .border-1 {
     border-style: var(--tw-border-style);
-    border-width: 0px;
+    border-width: 1px;
+  }
+  .border-gray-800 {
+    border-color: var(--color-gray-800);
   }
   .bg-blue-400 {
     background-color: var(--color-blue-400);
   }
+  .bg-gray-800 {
+    background-color: var(--color-gray-800);
+  }
   .bg-white {
     background-color: var(--color-white);
   }
+  .p-2 {
+    padding: calc(var(--spacing) * 2);
+  }
+  .p-3 {
+    padding: calc(var(--spacing) * 3);
+  }
   .p-5 {
     padding: calc(var(--spacing) * 5);
-  }
-  .px-6 {
-    padding-inline: calc(var(--spacing) * 6);
-  }
-  .py-3 {
-    padding-block: calc(var(--spacing) * 3);
   }
   .py-5 {
     padding-block: calc(var(--spacing) * 5);
@@ -277,6 +298,24 @@
 }
 body {
   background-color: var(--color-gray-400);
+}
+.btn {
+  border-radius: var(--radius-2xl);
+  border-style: var(--tw-border-style);
+  border-width: 0px;
+  background-color: var(--color-blue-400);
+  padding-inline: calc(var(--spacing) * 6);
+  padding-block: calc(var(--spacing) * 3);
+  color: var(--color-white);
+}
+.btn-danger {
+  border-radius: var(--radius-2xl);
+  border-style: var(--tw-border-style);
+  border-width: 0px;
+  background-color: var(--color-red-500);
+  padding-inline: calc(var(--spacing) * 6);
+  padding-block: calc(var(--spacing) * 3);
+  color: var(--color-white);
 }
 @property --tw-border-style {
   syntax: "*";
